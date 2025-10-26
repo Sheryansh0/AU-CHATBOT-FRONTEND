@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  @apply transition-all duration-300;
+}
+
+body {
+  @apply bg-white text-gray-900 dark:bg-gray-950 dark:text-gray-50;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  @apply w-2 h-2;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gray-100 dark:bg-gray-800;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-400 dark:bg-gray-600 rounded-lg hover:bg-gray-500 dark:hover:bg-gray-500;
+}
+
+/* Markdown styling */
+.prose-content h1,
+.prose-content h2,
+.prose-content h3 {
+  @apply font-bold mt-4 mb-2;
+}
+
+.prose-content code {
+  @apply bg-gray-200 dark:bg-gray-800 px-2 py-1 rounded text-sm font-mono;
+}
+
+.prose-content pre {
+  @apply bg-gray-200 dark:bg-gray-800 p-4 rounded-lg overflow-x-auto;
+}
+
+.prose-content a {
+  @apply text-primary hover:underline;
+}
+
+.prose-content ul,
+.prose-content ol {
+  @apply ml-4 my-2;
+}
